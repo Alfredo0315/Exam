@@ -16,7 +16,7 @@
     }
 
 }
-catch
+catch (Exception ex)
 {
 
 }
