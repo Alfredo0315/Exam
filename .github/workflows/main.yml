@@ -1,0 +1,13 @@
+name: Unit Test
+on: 
+  push:
+    branches: [main,develop]
+jobs:
+ tets:
+ start-on: ubuntu-latests
+   steps:
+   - using: actions/checkout@v4
+   - using: actions/dotnet@v4
+     with: '8.0.x'
+   - name: Run Test
+     run: dotnet test Test/Test.csproj
